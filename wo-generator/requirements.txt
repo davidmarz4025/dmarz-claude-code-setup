@@ -1,0 +1,4 @@
+reportlab>=4.0
+pypdf>=4.0
+# only needed when WO_DATA_SOURCE=databricks:
+databricks-sql-connector>=3.0

@@ -1,0 +1,10 @@
+MECHANICAL WORK ORDER
+Car: RX000482     Work Center: Mechanical     Status: W/MECH
+
+Line Items:
+1. BRK-PAD-250    Brake pad assembly         QTY 4
+2. SEAL-OR-118    O-ring seal, 1-1/8"        QTY 12
+3. BOLT-HEX-0.75  Hex bolt 3/4"              QTY 24
+4. GSKT-MAN-07    Manway gasket              QTY 1
+
+Notes: replace worn brake pads; reseal manway before green tag.

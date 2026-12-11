@@ -1,0 +1,9 @@
+car,line_no,part_number,description,quantity,status
+RX000482,10,BRK-PAD-250,Brake pad assembly,4,W/MECH
+RX000482,20,SEAL-OR-118,O-ring seal 1-1/8,12,W/MECH
+RX000482,30,BOLT-HEX-0.75,Hex bolt 3/4,24,W/MECH
+RX000931,10,LIN-EPOXY-2K,Epoxy lining kit,2,W/MECH
+RX000931,20,PRIMER-ZN-1,Zinc primer,3,W/MECH
+RX001204,10,WHEEL-SET-36,Wheelset 36-inch,1,GT
+RX001204,20,AXLE-STD-5,Standard axle,2,GT
+RX009999,10,SKIP-ME-1,Out of scope (status not in filter),1,SHIPPED

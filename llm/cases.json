@@ -1,0 +1,26 @@
+[
+  {
+    "name": "brake + seal WO",
+    "document": "MECHANICAL WORK ORDER\nCar: RX000482  Work Center: Mechanical  Status: W/MECH\n1. BRK-PAD-250 Brake pad QTY 4\n2. SEAL-OR-118 O-ring seal QTY 12\n3. BOLT-HEX-0.75 Hex bolt 3/4 QTY 24\n4. GSKT-MAN-07 Manway gasket QTY 1",
+    "expected": {
+      "car_number": "RX000482",
+      "line_items": [
+        {"part_number": "BRK-PAD-250", "quantity": 4},
+        {"part_number": "SEAL-OR-118", "quantity": 12},
+        {"part_number": "BOLT-HEX-0.75", "quantity": 24},
+        {"part_number": "GSKT-MAN-07", "quantity": 1}
+      ]
+    }
+  },
+  {
+    "name": "lining WO",
+    "document": "WORK ORDER\nCar RX000931  Work Center: Lining  Status: W/LINING\n- LIN-EPOXY-2K  Epoxy lining kit  qty 2\n- PRIMER-ZN-1   Zinc primer       qty 3",
+    "expected": {
+      "car_number": "RX000931",
+      "line_items": [
+        {"part_number": "LIN-EPOXY-2K", "quantity": 2},
+        {"part_number": "PRIMER-ZN-1", "quantity": 3}
+      ]
+    }
+  }
+]

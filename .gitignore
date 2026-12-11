@@ -1,0 +1,15 @@
+.claude/settings.local.json
+.env
+*.env
+feed/
+**/config.toml
+**/*secret*
+!.claude/hooks/guard-secrets.sh
+**/*credential*
+__pycache__/
+*.pyc
+.venv/
+wo-generator/Work Orders/
+_logs/
+_state/
+**/__pycache__/

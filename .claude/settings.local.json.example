@@ -1,0 +1,4 @@
+{
+  "permissions": { "allow": ["Bash(databricks:*)"] },
+  "env": { "WORKSPACE_DIR": "/absolute/path/to/your/workspace" }
+}

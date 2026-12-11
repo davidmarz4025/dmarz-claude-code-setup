@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Read", "Grep", "Glob",
+      "Bash(git status:*)", "Bash(git diff:*)", "Bash(git log:*)",
+      "Bash(python:*)", "Bash(pytest:*)", "Bash(ruff:*)"
+    ],
+    "deny": [
+      "Read(./.env)", "Read(./**/*secret*)", "Read(./**/*credential*)",
+      "Write(./.env)"
+    ]
+  },
+  "env": { "CLAUDE_CODE_ENABLE_TELEMETRY": "0" },
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Write|Edit",
+        "hooks": [{ "type": "command", "command": ".claude/hooks/guard-secrets.sh" }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "Write|Edit",
+        "hooks": [{ "type": "command", "command": ".claude/hooks/format-python.sh" }] }
+    ]
+  }
+}
